@@ -601,8 +601,8 @@ help(package = "PEhub")
 
 ## Citation
 
-> Tan J., Sun Y. PEhub reveals the hierarchical organization of multi-way
-> enhancer hubs in the human brain.
+> Tan J., Sun Y (2026). ##PEhub reveals the hierarchical organization of multi-way
+> enhancer hubs in the human brain##. Nucleic Acids Research. https://academic.oup.com/nar/article/54/22/gkag1385/9269581?login=true
 
 ## License
 
